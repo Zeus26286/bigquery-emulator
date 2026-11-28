@@ -157,7 +157,7 @@ require (
 	modernc.org/quickjs v0.18.2 // indirect
 )
 
-replace github.com/goccy/googlesqlite => github.com/Zeus26286/googlesqlite v0.3.2-0.20261117133739-232bc978334e
+replace github.com/goccy/googlesqlite => github.com/Zeus26286/googlesqlite v0.3.2-0.20261128092828-3f313561022a
 
 // Zeus26286/go-googlesql is go-googlesql v0.4.0 plus a fix that slices
 // the wasm memory with uint32 addresses, so a wasm heap past 2 GiB no
